@@ -1,0 +1,64 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 2em;
+}
+ /* <div id="btnContainer">
+            <label id="countLabel">0</label><br>
+            <button id="decrease">decrease</button>
+            <button id="resetBtn">reset</button>
+            <button id="increaseBtn">increase</button>
+        </div> */
+#btnContainer{
+    text-align: center;
+}
+#countLabel{
+    padding: 10px 20px;
+    font-size: 6.5rem;
+}
+#button{
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1em;
+}
+.buttons{
+    color: azure;
+    background-color: rgb(74, 109, 223);
+    width: 7rem;
+    height: 2.5rem;
+    cursor: pointer;
+    border: solid rgb(76, 126, 242);
+    border-radius: 5px;
+    transition: background-color 0.35s;
+}
+.buttons:hover{
+    background-color: blue;
+}
+.roll{
+    text-align: center;
+    justify-content: center;
+    padding-top: 5rem;
+}
+#myButton{
+
+    height:3rem;
+    width: 6rem;
+    border: solid black;
+    background-color: aliceblue;
+    font-weight: bold;
+    font-size: 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.75s ease-in-out;
+}
+#myLabels{
+    font-size: 3rem;
+}
+#myButton:hover{
+    box-shadow:0 0 7px grey;
+    background-color: skyblue;
+}
+#mySubmitBtn {
+    font-size: 0.5em;
+}
